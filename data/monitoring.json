@@ -23,6 +23,34 @@
   },
   {
     "saas_tool": {
+      "name": "UptimeRobot",
+      "url": "https://uptimerobot.com/",
+      "description": "Website monitoring and uptime tracking"
+    },
+    "alternative": {
+      "name": "SiteWatcher",
+      "url": "https://github.com/NikKurkov/sitewatcher",
+      "license": "MIT",
+      "docker": {
+        "official": true,
+        "image": "ghcr.io/nikkurkov/sitewatcher",
+        "tags": [
+          "sha-e2bae0f9da05bd91d695c6a6b8fb5241c37a5fc5"
+        ]
+      },
+      "self_hosted": true,
+      "cloud_variants": false,
+      "category_tags": [
+        "uptime",
+        "monitoring",
+        "status-page"
+      ]
+    },
+    "added_date": "2026-11-30",
+    "contributor": "NikKurkov"
+  },
+  {
+    "saas_tool": {
       "name": "Datadog",
       "url": "https://www.datadoghq.com/",
       "description": "Infrastructure and application monitoring"

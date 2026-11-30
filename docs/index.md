@@ -4,7 +4,7 @@ Welcome to the definitive directory of self-hosted alternatives to popular SaaS 
 
 ## 📊 Quick Stats
 
-- **68** total entries
+- **69** total entries
 - **9** categories
 - **Growing daily** with community contributions
 
@@ -15,7 +15,7 @@ Welcome to the definitive directory of self-hosted alternatives to popular SaaS 
 - [Development](./development.md) (10 tools)
 - [Finance](./finance.md) (6 tools)
 - [Media](./media.md) (7 tools)
-- [Monitoring](./monitoring.md) (7 tools)
+- [Monitoring](./monitoring.md) (8 tools)
 - [Productivity](./productivity.md) (7 tools)
 - [Security](./security.md) (7 tools)
 - [Storage](./storage.md) (8 tools)

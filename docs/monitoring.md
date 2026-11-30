@@ -11,6 +11,7 @@ Alternatives to popular SaaS tools in this category.
 | SaaS Tool | Alternative | License | Docker | Added |
 |-----------|-------------|---------|--------|-------|
 |[UptimeRobot](https://uptimerobot.com/)|[Uptime Kuma](https://github.com/louislam/uptime-kuma)|MIT|✅ louislam/uptime-kuma|2024-01-15|
+|[UptimeRobot](https://uptimerobot.com/)|[SiteWatcher](https://github.com/NikKurkov/sitewatcher)|MIT|✅ ghcr.io/nikkurkov/sitewatcher|2026-11-30|
 |[Datadog](https://www.datadoghq.com/)|[Prometheus](https://prometheus.io/)|Apache-2.0|✅ prom/prometheus|2024-01-15|
 |[Sentry](https://sentry.io/)|[OpenReplay](https://openreplay.com/)|Apache-2.0|✅ openreplay/analytics|2024-01-15|
 |[New Relic](https://newrelic.com/)|[SigNoz](https://signoz.io/)|Apache-2.0|✅ signoz/signoz|2024-01-15|
@@ -21,5 +22,5 @@ Alternatives to popular SaaS tools in this category.
 
 ---
 
-*Last updated: 2026-11-16 10:21:27 UTC*
-*7 entries in this category*
+*Last updated: 2026-11-30 14:45:41 UTC*
+*8 entries in this category*
